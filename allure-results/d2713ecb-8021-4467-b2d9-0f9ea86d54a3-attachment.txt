@@ -1,0 +1,2 @@
+searching for product : Macbook
+clicking on product :MacBook Air

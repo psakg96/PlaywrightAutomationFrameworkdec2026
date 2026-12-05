@@ -1,0 +1,9 @@
+****************
+{
+  id: 8727229,
+  name: 'ashok',
+  email: 'ashok@yahoo.com',
+  gender: 'male',
+  status: 'active'
+}
+status code is:201

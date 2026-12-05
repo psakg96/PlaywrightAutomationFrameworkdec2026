@@ -38,7 +38,7 @@ jobs:
            # Install browsers only when cache is missing
             - name: Install Playwright Browsers
               if: steps.playwright-cache. outputs.cache-hit != 'true'
-              run: npx playwright install -- with-deps chromium
+              run: npx playwright install --with-deps chromium
 
            # Install only OS dependencies when browsers are restored from cache
             - name: Install Playwright OS Dependencies (Cached)

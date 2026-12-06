@@ -1,0 +1,74 @@
+********
+[
+  {
+    id: 8729142,
+    name: 'Nishant Automation',
+    email: 'nltech1796526639608@gmail.com',
+    gender: 'male',
+    status: 'active'
+  },
+  {
+    id: 8729140,
+    name: 'Nishant Automation',
+    email: 'nltech1796526444253@gmail.com',
+    gender: 'male',
+    status: 'active'
+  },
+  {
+    id: 8729130,
+    name: 'Nishant Automation',
+    email: 'nltech1796525981613@gmail.com',
+    gender: 'male',
+    status: 'active'
+  },
+  {
+    id: 8729128,
+    name: 'Nishant Automation',
+    email: 'nltech1796525895730@gmail.com',
+    gender: 'male',
+    status: 'active'
+  },
+  {
+    id: 8729123,
+    name: 'Nishant Automation',
+    email: 'nltech1796525412144@gmail.com',
+    gender: 'male',
+    status: 'active'
+  },
+  {
+    id: 8729121,
+    name: 'Nishant Automation',
+    email: 'nltech1796525039727@gmail.com',
+    gender: 'male',
+    status: 'active'
+  },
+  {
+    id: 8729119,
+    name: 'Nishant Automation',
+    email: 'nltech1796524667437@gmail.com',
+    gender: 'male',
+    status: 'active'
+  },
+  {
+    id: 8729116,
+    name: 'Nishant Automation',
+    email: 'nltech1796524423085@gmail.com',
+    gender: 'male',
+    status: 'active'
+  },
+  {
+    id: 8729108,
+    name: 'Nishant Automation',
+    email: 'nltech1796522854503@gmail.com',
+    gender: 'male',
+    status: 'active'
+  },
+  {
+    id: 8729100,
+    name: 'Nishant Automation',
+    email: 'nltech1796521559226@gmail.com',
+    gender: 'male',
+    status: 'active'
+  }
+]
+status code is:200

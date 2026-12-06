@@ -46,7 +46,7 @@ test('Fprgot pwd link exist', async({loginpage})=>
 
 })
 
-test('user doing actual login test', async({loginpage,homepage})=>
+test('user doing actual login test @sanity', async({loginpage,homepage})=>
 {
    //await loginpage.doLogin("psakg96@gmail.com","Ashok@123");
    await loginpage.doLogin(process.env.USER_NAME!, process.env.PASSWORD!); // ! -> used saying usename an dpassword will not be blank

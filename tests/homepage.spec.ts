@@ -40,7 +40,7 @@ test('Homepage title test',async({homepage})=>
     expect(homePageTitle).toBe("My Account");
 })
 
-test('Homepage logot link test', async({homepage})=>
+test('Homepage logot link test @sanity', async({homepage})=>
 {
     let logotlinkavlble = await homepage.isLogoutlinkavailable();
     expect(logotlinkavlble).toBeTruthy();

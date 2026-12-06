@@ -54,13 +54,13 @@ pipeline {
 
         DEV_REPOSITORY = 'https://github.com/jglick/simple-maven-project-with-tests.git'
 
-        PLAYWRIGHT_REPOSITORY = 'https://github.com/testautomation093/PlaywrightAutomationFWAugust2026Weekends.git'
+        PLAYWRIGHT_REPOSITORY = 'https://github.com/psakg96/PlaywrightAutomationFrameworkdec2026'
 
-        MAVEN_HOME = tool 'maven'
+        MAVEN_HOME = tool 'Maven'
 
         NODEJS_HOME = tool 'NodeJs'
         
-        JAVA_HOME  = tool 'jdk17'
+        JAVA_HOME  = tool 'jdk21'
 
     }
 

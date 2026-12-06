@@ -40,14 +40,14 @@ test('Homepage title test',async({homepage})=>
     expect(homePageTitle).toBe("My Account");
 })
 
-test('Homepage logot link test @sanity', async({homepage})=>
+test('Homepage logot link test ', async({homepage})=>
 {
     let logotlinkavlble = await homepage.isLogoutlinkavailable();
     expect(logotlinkavlble).toBeTruthy();
 
 })
 
-test('Homeage headers test', async({homepage})=>
+test('Homeage headers test @sanity', async({homepage})=>
 {
     let headerscount =await homepage.getHomepageheaders();
     expect.soft(headerscount).toHaveLength(3);
